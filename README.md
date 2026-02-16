@@ -89,16 +89,6 @@ npm run dev
 
 ## 📍 Configuration
 
-Edit `backend/.env` to configure:
-
-```env
-# Database
-DATABASE_URL=sqlite:///./attendance.db
-
-# JWT Settings
-SECRET_KEY=your-secret-key-here
-ALGORITHM=HS256
-ACCESS_TOKEN_EXPIRE_MINUTES=1440
 
 # Geofencing (Update with your office coordinates)
 OFFICE_LAT=28.6139
